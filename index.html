@@ -1,39 +1,210 @@
-<section class="welcome">
+<!doctype html>
+<html lang="en">
 
-    <div class="left-panel">
-        <div class="profile-box">
-            <div class="profile-mark">∴</div>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-            <h2>
-                My<br>
-                Math<br>
-                Pages
-            </h2>
-        </div>
-    </div>
+    <title>Edamame — Mathematics</title>
 
-    <div class="welcome-message">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        <p class="handwriting">Welcome!</p>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet"
+    >
 
-        <div class="intro">
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
 
-            <p>
-                I will be starting my third year as a mathematics undergraduate.
-            </p>
 
-            <p>
-                I am currently self-studying bifurcation theory in preparation
-                for working on a PDE problem involving the Cahn–Hilliard equations.
-            </p>
+<body>
 
-            <p>
-                On this website, you can find my mathematical notes,
-                proofs, and recent projects.
-            </p>
+    <!-- =====================================================
+         NAVIGATION
+         ===================================================== -->
 
-        </div>
+    <header class="topbar">
 
-    </div>
+        <a class="brand" href="index.html">
+            Edamame
+        </a>
 
-</section>
+        <nav>
+            <a class="active" href="index.html">Home</a>
+            <a href="notes.html">Notes</a>
+            <a href="research.html">Research</a>
+            <a href="about.html">About me</a>
+            <a href="miscellaneous.html">Miscellaneous</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN HOMEPAGE
+         ===================================================== -->
+
+    <main class="home">
+
+
+        <!-- =========================
+             WELCOME
+             ========================= -->
+
+        <section class="welcome">
+
+
+            <!-- Left-hand box -->
+
+            <div class="left-panel">
+
+                <div class="profile-box">
+
+                    <div class="profile-mark">
+                        ∴
+                    </div>
+
+                    <h2>
+                        My<br>
+                        Math<br>
+                        Pages
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- Welcome text -->
+
+            <div class="welcome-message">
+
+                <p class="handwriting">
+                    Welcome!
+                </p>
+
+                <div class="intro">
+
+                    <p>
+                        I will be starting my third year as a mathematics
+                        undergraduate.
+                    </p>
+
+                    <p>
+                        I am currently self-studying bifurcation theory as
+                        preparation for a PDE problem involving the
+                        Cahn–Hilliard equations.
+                    </p>
+
+                    <p>
+                        This website is a collection of my mathematical notes,
+                        proofs, and recent projects.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             SITE SECTIONS
+             ================================================= -->
+
+        <section class="home-links">
+
+
+            <a href="notes.html">
+
+                <span class="file-number">
+                    01
+                </span>
+
+                <strong>
+                    Notes
+                </strong>
+
+                <span class="arrow">
+                    →
+                </span>
+
+            </a>
+
+
+            <a href="research.html">
+
+                <span class="file-number">
+                    02
+                </span>
+
+                <strong>
+                    Research
+                </strong>
+
+                <span class="arrow">
+                    →
+                </span>
+
+            </a>
+
+
+            <a href="about.html">
+
+                <span class="file-number">
+                    03
+                </span>
+
+                <strong>
+                    About me
+                </strong>
+
+                <span class="arrow">
+                    →
+                </span>
+
+            </a>
+
+
+            <a href="miscellaneous.html">
+
+                <span class="file-number">
+                    04
+                </span>
+
+                <strong>
+                    Miscellaneous
+                </strong>
+
+                <span class="arrow">
+                    →
+                </span>
+
+            </a>
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+         ===================================================== -->
+
+    <footer>
+        © 2026 Edamame
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
