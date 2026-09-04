@@ -1,18 +1,13 @@
-/* =========================================================
-   EDAMAME — Personal Mathematics Website
-   ========================================================= */
-
 * {
     box-sizing: border-box;
 }
 
 :root {
-    --bg: #171717;
-    --surface: #1c1c1c;
+    --bg: #181818;
     --text: #f2f0eb;
     --muted: #aaa9a4;
     --line: #777773;
-    --soft-line: #3d3d3a;
+    --surface: #202020;
 }
 
 html {
@@ -33,9 +28,9 @@ a {
 }
 
 
-/* =========================================================
+/* ==============================
    HEADER
-   ========================================================= */
+   ============================== */
 
 .topbar {
     width: calc(100% - 34px);
@@ -43,7 +38,7 @@ a {
     min-height: 125px;
 
     margin: 0 auto;
-    padding: 15px 0 12px;
+    padding: 15px 0;
 
     display: flex;
     align-items: center;
@@ -58,18 +53,13 @@ a {
     font-family: "Caveat", cursive;
     font-size: clamp(3rem, 4vw, 4.2rem);
     font-weight: 400;
+
     line-height: 0.9;
 
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 12px;
 }
-
-
-/*
-   IMPORTANT:
-   Your HTML uses <nav>, not <nav class="nav">.
-*/
 
 .topbar nav {
     flex: 1;
@@ -82,11 +72,10 @@ a {
 }
 
 .topbar nav a {
-    position: relative;
-
     font-family: "Caveat", cursive;
     font-size: clamp(2rem, 3vw, 3.1rem);
     font-weight: 400;
+
     line-height: 1;
 
     transition: transform 0.2s ease;
@@ -96,39 +85,16 @@ a {
     transform: translateY(-2px);
 }
 
-.topbar nav a.active::after {
-    content: "";
 
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -13px;
+/* ==============================
+   HOMEPAGE
+   ============================== */
 
-    height: 1px;
-    background: var(--text);
-}
-
-
-/* =========================================================
-   GENERAL CONTAINERS
-   ========================================================= */
-
-.home,
-.page {
+.home {
     width: calc(100% - 34px);
     max-width: 1500px;
     margin: 0 auto;
 }
-
-.page {
-    max-width: 1200px;
-    padding-bottom: 120px;
-}
-
-
-/* =========================================================
-   HOMEPAGE
-   ========================================================= */
 
 .welcome {
     min-height: 610px;
@@ -182,7 +148,6 @@ a {
 
     font-family: Georgia, serif;
     font-size: 2.7rem;
-    line-height: 1;
 }
 
 .profile-box h2 {
@@ -191,6 +156,7 @@ a {
     font-family: "Caveat", cursive;
     font-size: clamp(4rem, 5vw, 5.5rem);
     font-weight: 400;
+
     line-height: 0.82;
 }
 
@@ -208,6 +174,7 @@ a {
     font-family: "Caveat", cursive;
     font-size: clamp(4.5rem, 8vw, 8rem);
     font-weight: 400;
+
     line-height: 0.82;
 }
 
@@ -217,6 +184,7 @@ a {
     margin-top: 70px;
 
     color: var(--muted);
+
     font-size: 1.08rem;
     line-height: 2.05;
 }
@@ -230,9 +198,9 @@ a {
 }
 
 
-/* =========================================================
-   HOMEPAGE QUICK LINKS
-   ========================================================= */
+/* ==============================
+   HOMEPAGE LINKS
+   ============================== */
 
 .home-links {
     display: grid;
@@ -271,287 +239,19 @@ a {
     font-weight: 400;
 }
 
-.home-links span,
-.home-links em {
-    color: var(--muted);
-    font-size: 0.75rem;
-    font-style: normal;
-}
-
-.home-links .arrow {
-    color: var(--muted);
-    font-size: 1.2rem;
-}
-
-
-/* =========================================================
-   PAGE TITLES
-   ========================================================= */
-
-.page-title {
-    padding: 95px 0 70px;
-
-    border-bottom: 1px solid var(--line);
-}
-
-.eyebrow {
-    margin: 0 0 22px;
-
-    color: var(--muted);
-    font-size: 0.7rem;
-    letter-spacing: 0.18em;
-}
-
-.page-title h1 {
-    margin: 0;
-
-    font-family: "Caveat", cursive;
-    font-size: clamp(4.8rem, 10vw, 8.5rem);
-    font-weight: 400;
-    line-height: 0.82;
-}
-
-.page-title > p:last-child {
-    max-width: 800px;
-
-    margin-top: 35px;
-
-    color: var(--muted);
-    line-height: 1.9;
-}
-
-
-/* =========================================================
-   NOTES / RESEARCH
-   ========================================================= */
-
-.status {
-    padding: 24px 0;
-
-    color: var(--muted);
-    font-size: 0.8rem;
-}
-
-.subject-section,
-.research-subsection {
-    margin-top: 70px;
-}
-
-.subject-heading,
-.research-subsection > h2 {
-    margin: 0;
-    padding-bottom: 18px;
-
-    border-bottom: 1px solid var(--line);
-
-    font-family: "Caveat", cursive;
-    font-size: 3.4rem;
-    font-weight: 400;
-    line-height: 1;
-}
-
-.file-list {
-    border-bottom: 1px solid var(--line);
-}
-
-.file-card {
-    display: grid;
-    grid-template-columns: 60px 1fr 100px;
-    align-items: center;
-
-    gap: 25px;
-    padding: 25px 5px;
-
-    border-bottom: 1px solid var(--soft-line);
-
-    transition:
-        background 0.2s ease,
-        padding-left 0.2s ease;
-}
-
-.file-card:last-child {
-    border-bottom: 0;
-}
-
-.file-card:hover {
-    background: var(--surface);
-    padding-left: 16px;
-}
-
-.file-number,
-.file-meta {
+.file-number {
     color: var(--muted);
     font-size: 0.7rem;
 }
 
-.file-title {
-    font-size: 0.98rem;
-    font-weight: 500;
-    line-height: 1.5;
-
-    overflow-wrap: anywhere;
-}
-
-.file-meta {
-    text-align: right;
-}
-
-.empty {
-    padding: 28px 0;
-
+.arrow {
     color: var(--muted);
-    font-size: 0.85rem;
-
-    border-bottom: 1px solid var(--line);
 }
 
 
-/* =========================================================
-   ABOUT PAGE
-   ========================================================= */
-
-.about-content {
-    max-width: 900px;
-    padding: 95px 0 120px;
-}
-
-.about-intro {
-    max-width: 780px;
-
-    margin: 0 0 100px;
-
-    color: var(--text);
-    font-size: 1.18rem;
-    line-height: 2.05;
-}
-
-.cv-section {
-    margin-bottom: 80px;
-}
-
-.cv-section h2 {
-    margin: 0 0 30px;
-    padding-bottom: 15px;
-
-    border-bottom: 1px solid var(--line);
-
-    font-family: "Caveat", cursive;
-    font-size: 3.4rem;
-    font-weight: 400;
-    line-height: 1;
-}
-
-.cv-section ul {
-    margin: 0;
-    padding-left: 25px;
-}
-
-.cv-section li {
-    margin-bottom: 24px;
-    padding-left: 8px;
-
-    font-size: 0.98rem;
-    line-height: 1.8;
-}
-
-.cv-section li:last-child {
-    margin-bottom: 0;
-}
-
-.cv-section strong {
-    font-weight: 600;
-}
-
-.cv-section span {
-    display: block;
-
-    margin-top: 3px;
-
-    color: var(--muted);
-    font-size: 0.78rem;
-}
-
-.cv-section li p {
-    max-width: 760px;
-
-    margin: 9px 0 0;
-
-    color: var(--muted);
-    line-height: 1.85;
-}
-
-
-/* =========================================================
-   MISCELLANEOUS / BOOKS
-   ========================================================= */
-
-.book-section {
-    margin-top: 90px;
-    padding-bottom: 25px;
-}
-
-.book-section > h2 {
-    margin: 0 0 45px;
-    padding-bottom: 17px;
-
-    border-bottom: 1px solid var(--line);
-
-    font-family: "Caveat", cursive;
-    font-size: 3.6rem;
-    font-weight: 400;
-    line-height: 1;
-}
-
-.book-category {
-    margin: 0 0 70px 35px;
-}
-
-.book-category:last-child {
-    margin-bottom: 20px;
-}
-
-.book-category h3 {
-    margin: 0 0 28px;
-
-    font-family: "Caveat", cursive;
-    font-size: 2.6rem;
-    font-weight: 400;
-    line-height: 1;
-}
-
-.book-list {
-    margin: 0;
-    padding-left: 25px;
-}
-
-.book-list li {
-    margin-bottom: 21px;
-    padding-left: 10px;
-
-    font-size: 0.98rem;
-    line-height: 1.75;
-}
-
-.book-list li:last-child {
-    margin-bottom: 0;
-}
-
-.book-list strong {
-    font-weight: 600;
-}
-
-.book-note {
-    margin-left: 5px;
-
-    color: var(--muted);
-    font-size: 0.8rem;
-    font-style: italic;
-}
-
-
-/* =========================================================
+/* ==============================
    FOOTER
-   ========================================================= */
+   ============================== */
 
 footer {
     width: calc(100% - 34px);
@@ -567,9 +267,9 @@ footer {
 }
 
 
-/* =========================================================
-   RESPONSIVE
-   ========================================================= */
+/* ==============================
+   MOBILE
+   ============================== */
 
 @media (max-width: 950px) {
 
@@ -621,12 +321,9 @@ footer {
 
     .brand {
         align-self: flex-start;
-        font-size: 3rem;
     }
 
     .topbar nav {
-        width: 100%;
-
         flex-wrap: wrap;
         justify-content: flex-start;
 
@@ -637,14 +334,6 @@ footer {
         font-size: 1.8rem;
     }
 
-    .topbar nav a.active::after {
-        bottom: -5px;
-    }
-
-    .page-title {
-        padding: 65px 0 50px;
-    }
-
     .welcome-message {
         padding: 70px 7vw;
     }
@@ -652,76 +341,5 @@ footer {
     .intro {
         margin-top: 55px;
         font-size: 1rem;
-        line-height: 1.9;
-    }
-
-    .subject-heading,
-    .research-subsection > h2,
-    .cv-section h2 {
-        font-size: 2.8rem;
-    }
-
-    .book-section > h2 {
-        font-size: 3rem;
-    }
-
-    .book-category {
-        margin-left: 10px;
-        margin-bottom: 55px;
-    }
-
-    .book-category h3 {
-        font-size: 2.3rem;
-    }
-
-    .file-card {
-        grid-template-columns: 35px 1fr 55px;
-        gap: 12px;
-    }
-}
-
-
-@media (max-width: 450px) {
-
-    .home,
-    .page,
-    .topbar,
-    footer {
-        width: calc(100% - 24px);
-    }
-
-    .left-panel {
-        padding: 50px 20px;
-    }
-
-    .profile-box {
-        min-height: 300px;
-        padding: 45px 38px;
-    }
-
-    .profile-box h2 {
-        font-size: 4rem;
-    }
-
-    .welcome-message {
-        padding: 60px 25px;
-    }
-
-    .handwriting {
-        font-size: 4.5rem;
-    }
-
-    .intro {
-        margin-top: 50px;
-    }
-
-    .home-links a {
-        grid-template-columns: 40px 1fr 20px;
-        gap: 12px;
-        padding: 22px 12px;
-    }
-
-    .home-links strong {
-        font-size: 2rem;
     }
 }
