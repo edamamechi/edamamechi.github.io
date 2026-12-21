@@ -1,1 +1,1 @@
-
+This folder contains all the materials I used to study MAT3006-Real Analysis. The contents of this course in CUHK(SZ) include an introduction to lebesgue measure, measurable functions,lebesgue integral and its properties, spaces for integrable functions and an introduction to weak convergence.
