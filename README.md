@@ -1,15 +1,20 @@
-# Edamame Mathematics Website
+# Edamamechi — new website starter
 
-Automatically reads the public `edamamechi/NOTES` GitHub repository.
+This is the first visual foundation for the rebuilt GitHub Pages website.
 
-Rules:
-- `Συναρτησιακη Αναλυση` → Mathematical Analysis
-- Complex Analysis titles → Complex Analysis
-- Real Analysis titles → Real Analysis
-- Differential equation / ODE / PDE titles → Differential Equations
-- `.py` → Research / Python Projects
-- `έρευνα` → Research notes
-- `ΘΕΜΑΤΑ ΠΑΝΕΛΛΑΔΙΚΩΝ` → High School College Entrance Exam Material
-- recommended books → Miscellaneous
+## Files
+- `index.html` — homepage
+- `assets/css/style.css` — responsive design and light/dark themes
+- `assets/js/main.js` — theme toggle, mobile navigation, current year
+- `content/` — future home for research, notes, and library material
 
-This version reads files in the repository root. The links point to the original GitHub files.
+## Publish
+Keep GitHub Pages configured to publish from `main` / `(root)`.
+Upload/replace the files in this folder at the repository root and commit them.
+The existing `about.html`, `research.html`, `notes.html`, and `miscellaneous.html`
+are not yet replaced; the next development step is to build those pages and
+their content index before removing the old pages.
+
+## Notes
+This version uses relative paths so it works on `https://edamamechi.github.io/`.
+No Jekyll or build step is required.
