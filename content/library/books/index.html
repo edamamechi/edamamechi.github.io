@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal library of books, articles and resources.">
+  <title>Library — Edamame</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/main.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="../../index.html">
+    <span class="brand-mark">e<span>.</span></span>
+    <span class="brand-name">edamamechi</span>
+  </a>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="../../index.html">Home</a>
+    <a href="../research/">Research</a>
+    <a href="../notes/">Notes</a>
+    <a class="active" href="./">Library</a>
+    <a href="../../about.html">About</a>
+  </nav>
+
+  <button class="theme-toggle" type="button"
+          aria-label="Switch colour theme"
+          title="Switch colour theme">
+    <svg class="sun-icon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="3.8"/>
+      <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l-1.42 1.42m11.3-11.3 1.42-1.42"/>
+    </svg>
+    <svg class="moon-icon" viewBox="0 0 24 24">
+      <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z"/>
+    </svg>
+  </button>
+
+  <button class="menu-toggle" type="button"
+          aria-expanded="false" aria-label="Open navigation">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main id="main">
+  <section class="section-wrap" style="padding-top:90px;padding-bottom:70px">
+
+    <p class="eyebrow">BOOKS / ARTICLES / RESOURCES</p>
+
+    <h1>My Library<span class="accent-dot">.</span></h1>
+
+    <p class="hero-text">
+      A collection of books, articles, references and other
+      interesting things worth keeping.
+    </p>
+
+    <div class="feature-grid" style="margin-top:55px">
+
+      <a class="feature-card feature-library" href="books/">
+        <div class="card-top">
+          <span class="card-number">01 / READING</span>
+          <span class="card-arrow">↗</span>
+        </div>
+        <div class="feature-symbol symbol-library">▤</div>
+        <div>
+          <h3>Books</h3>
+          <p>Mathematics, literature and books I have found interesting.</p>
+        </div>
+        <span class="card-bottom">BROWSE BOOKS →</span>
+      </a>
+
+      <a class="feature-card feature-library" href="articles/">
+        <div class="card-top">
+          <span class="card-number">02 / REFERENCES</span>
+          <span class="card-arrow">↗</span>
+        </div>
+        <div class="feature-symbol symbol-library">⌘</div>
+        <div>
+          <h3>Articles & Resources</h3>
+          <p>Articles, online resources and references</p>
+        </div>
+        <span class="card-bottom">EXPLORE RESOURCES →</span>
+      </a>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer section-wrap">
+  <span>© <span id="year"></span> EDAMAMECHI</span>
+  <span>That's all folks <b>✳</b></span>
+  <a href="#main">BACK TO TOP ↑</a>
+</footer>
+
+</body>
+</html>
