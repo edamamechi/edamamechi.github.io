@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-        content="Mathematical modelling of plant communities using Lotka-Volterra equations.">
+        content="The Mediterranean Plant Community Model: modelling plant community responses to irregular drought using Lotka–Volterra competition equations.">
 
   <title>Plant Community Modelling — Edamame</title>
 
@@ -98,6 +98,17 @@
       padding: 28px;
       margin-top: 30px;
     }
+
+    .project-section ul {
+      max-width: 750px;
+      color: var(--muted);
+      line-height: 1.85;
+      padding-left: 22px;
+    }
+
+    .project-section li {
+      margin-bottom: 10px;
+    }
   </style>
 </head>
 
@@ -146,7 +157,10 @@
 
 </header>
 
+
 <main id="main">
+
+  <!-- HERO -->
 
   <section class="project-hero section-wrap">
 
@@ -161,16 +175,20 @@
     </h1>
 
     <p class="project-intro">
-      A collaborative project exploring the mathematical modelling
-      of plant communities through a Lotka–Volterra framework.
+      The Mediterranean Plant Community Model (MPCM):
+      a mathematical and computational study of plant community
+      dynamics under irregular drought, environmental stress
+      and interspecific competition.
     </p>
 
     <p class="project-tag">
-      ECOLOGICAL MODELLING · LOTKA–VOLTERRA · PYTHON
+      ECOLOGICAL MODELLING · LOTKA–VOLTERRA · BIODIVERSITY · PYTHON
     </p>
 
   </section>
 
+
+  <!-- PROJECT OVERVIEW -->
 
   <section class="project-section section-wrap">
 
@@ -179,17 +197,35 @@
     <h2>About the project</h2>
 
     <p>
-      This project investigates the modelling of a plant community in the Mediterenan region
-      using Lotka–Volterra equations. It uses a soil moisture availability function and 
+      Climate change and human activities have intensified drought
+      conditions, placing increasing pressure on plant communities.
+      The Mediterranean region is particularly vulnerable due to its
+      characteristic climate, with relatively wet winters and hot,
+      dry summers. Irregular drought events can further disrupt
+      plant growth, reproduction and long-term survival.
     </p>
 
     <p>
-      The project combines mathematical modelling and computational
-      methods to investigate the dynamics of the plant community.
+      In this project, we developed the Mediterranean Plant Community
+      Model (MPCM) to investigate how plant communities respond to
+      varying environmental conditions. The model combines
+      species-specific drought responses with interspecific
+      competition to study the evolution of plant biomass under
+      different climatic and environmental scenarios.
+    </p>
+
+    <p>
+      Five plant species were considered, representing three
+      drought-response strategies: dehydration avoidance,
+      dehydration tolerance and dehydration escape. The study
+      uses a Mediterranean region in Spain as its geographical
+      reference.
     </p>
 
   </section>
 
+
+  <!-- COLLABORATION -->
 
   <section class="project-section section-wrap">
 
@@ -198,7 +234,8 @@
     <h2>Project team</h2>
 
     <p>
-      This is a joint project developed in collaboration with:
+      This project was developed collaboratively as part of the
+      MAT3300 Mathematical Modeling course at CUHK-Shenzhen.
     </p>
 
     <div class="team-list">
@@ -208,11 +245,11 @@
       </div>
 
       <div class="team-member">
-        Kelly Marlene
+        Johanes Rafael Christianto
       </div>
 
       <div class="team-member">
-        Johanes Raphael Christianto
+        Kelly Marlene
       </div>
 
     </div>
@@ -220,24 +257,142 @@
   </section>
 
 
+  <!-- MATHEMATICAL FRAMEWORK -->
+
   <section class="project-section section-wrap">
 
     <p class="eyebrow">03 / MATHEMATICAL FRAMEWORK</p>
 
-    <h2>Lotka–Volterra modelling</h2>
+    <h2>Lotka–Volterra competition model</h2>
 
     <p>
-      The mathematical framework is based on Lotka–Volterra
-      population dynamics, adapted to represent the interactions
-      within a plant community.
+      The central mathematical framework is a Lotka–Volterra
+      competition model describing the biomass dynamics of
+      interacting plant species.
+    </p>
+
+    <p>
+      The classical competition framework is extended to incorporate
+      environmental factors that influence plant growth and survival.
+      In particular, species-specific water availability modifies
+      growth rates, while drought-related senescence introduces
+      additional biomass losses. Interspecific competition is
+      represented through species-dependent competition coefficients.
     </p>
 
     <div class="project-note">
 
       <p>
-        The governing equations, modelling assumptions,
-        parameters and numerical methods will be documented
-        here as the project develops.
+        The integrated model considers:
+      </p>
+
+      <ul>
+        <li>Species-specific growth responses to soil moisture availability.</li>
+        <li>Water-stress-induced senescence.</li>
+        <li>Interspecific competition and shared carrying capacity.</li>
+        <li>Atmospheric pollution effects on plant growth.</li>
+        <li>Habitat reduction through changes in carrying capacity.</li>
+      </ul>
+
+    </div>
+
+  </section>
+
+
+  <!-- ENVIRONMENTAL MODELLING -->
+
+  <section class="project-section section-wrap">
+
+    <p class="eyebrow">04 / ENVIRONMENTAL MODELLING</p>
+
+    <h2>Water availability and irregular drought</h2>
+
+    <p>
+      Historical soil-moisture data from ERA5-Land were used to
+      construct a forecasting framework for environmental water
+      availability. Shallow and deep soil-moisture components
+      were modelled separately, allowing species to experience
+      different effective water availability according to their
+      relative dependence on each soil layer.
+    </p>
+
+    <p>
+      Stochastic autoregressive models were used to represent
+      soil-moisture variability. A two-state Markov chain was
+      subsequently incorporated to generate irregular drought
+      events with different durations, intensities and seasonal
+      timings.
+    </p>
+
+    <p>
+      Atmospheric pollution was also considered through historical
+      ozone and nitrogen dioxide data from the Copernicus
+      Atmosphere Monitoring Service (CAMS). Habitat reduction
+      was represented through a gradual reduction in the
+      effective carrying capacity.
+    </p>
+
+  </section>
+
+
+  <!-- BIODIVERSITY -->
+
+  <section class="project-section section-wrap">
+
+    <p class="eyebrow">05 / BIODIVERSITY & COMMUNITY STABILITY</p>
+
+    <h2>Species richness and composition</h2>
+
+    <p>
+      An important part of the project investigates how the number
+      and identity of species influence the overall behaviour
+      of a plant community.
+    </p>
+
+    <p>
+      We compared communities with different species combinations
+      under identical weather conditions and examined three
+      community-level measures:
+    </p>
+
+    <ul>
+      <li>
+        <strong>Biodiversity effect:</strong>
+        the difference between the final biomass of a mixed
+        community and the corresponding additive expectation
+        from independent monocultures.
+      </li>
+
+      <li>
+        <strong>Simpson's Diversity Index:</strong>
+        a measure of how evenly biomass is distributed among
+        the species in a community.
+      </li>
+
+      <li>
+        <strong>Temporal coefficient of variation:</strong>
+        a measure of fluctuations in total community biomass,
+        used to assess temporal stability.
+      </li>
+    </ul>
+
+    <p>
+      We also used Ordinary Least Squares regression to investigate
+      the contributions of individual species and pairwise
+      species interactions to biodiversity effects and temporal
+      stability.
+    </p>
+
+    <div class="project-note">
+
+      <p>
+        In our simulations, increasing species richness was
+        associated with lower temporal variability in total
+        community biomass. However, richer communities also
+        exhibited lower total biomass relative to the sum of
+        independent monocultures. The results further indicated
+        that species identity and pairwise interactions matter
+        when assessing community stability.
       </p>
 
     </div>
@@ -245,35 +400,143 @@
   </section>
 
 
+  <!-- RESULTS -->
+
   <section class="project-section section-wrap">
 
-    <p class="eyebrow">04 / COMPUTATIONAL MATERIALS</p>
+    <p class="eyebrow">06 / RESULTS & INTERPRETATION</p>
 
-    <h2>Code & Results</h2>
+    <h2>Community responses to environmental stress</h2>
 
     <p>
-      Python implementations, datasets and visualisations
-      associated with this project will be collected below.
+      The simulations show that drought-response strategies
+      strongly influence the biomass trajectories of individual
+      species. The timing, intensity and persistence of drought
+      events also affect the capacity of plants to recover
+      following periods of water stress.
+    </p>
+
+    <p>
+      The results highlight several important aspects of
+      community dynamics:
+    </p>
+
+    <ul>
+      <li>
+        Species richness was associated with greater temporal
+        stability in community biomass.
+      </li>
+
+      <li>
+        Species composition influenced both biodiversity effects
+        and temporal stability, with some pairwise interactions
+        producing particularly different outcomes.
+      </li>
+
+      <li>
+        Drought timing was important: events occurring during
+        normally wet periods could interfere with natural
+        recovery and produce pronounced biomass reductions.
+      </li>
+
+      <li>
+        Under more frequent drought conditions, greater species
+        richness contributed to increased temporal stability
+        in the simulations.
+      </li>
+
+      <li>
+        Pollution and habitat reduction introduced additional
+        biomass losses, while long-term outcomes were strongly
+        influenced by the sequence of water availability.
+      </li>
+    </ul>
+
+    <p>
+      A sensitivity analysis further examined how water
+      availability, pollution sensitivity and competition
+      intensity influence the resulting species biomass
+      trajectories.
+    </p>
+
+  </section>
+
+
+  <!-- LIMITATIONS -->
+
+  <section class="project-section section-wrap">
+
+    <p class="eyebrow">07 / MODEL SCOPE</p>
+
+    <h2>Strengths and limitations</h2>
+
+    <p>
+      The model combines real-world environmental datasets with
+      species-specific drought responses and several ecological
+      mechanisms in a unified mathematical framework. Its
+      environmental forecasting methodology could also be
+      adapted to other geographical regions, provided suitable
+      data and recalibration are available.
+    </p>
+
+    <p>
+      Nevertheless, several limitations remain. Some parameters
+      are based on limited literature data or modelling
+      assumptions rather than direct experimental calibration.
+      The model also simplifies plant physiology by focusing
+      primarily on water availability, while excluding factors
+      such as nutrient dynamics, temperature, light and
+      physiological adaptation. Processes such as seed
+      dispersal, recruitment and recolonisation are not
+      explicitly represented.
+    </p>
+
+    <p>
+      Consequently, the numerical predictions should be
+      interpreted within the assumptions and scope of the model.
+    </p>
+
+  </section>
+
+
+  <!-- REPORT AND MATERIALS -->
+
+  <section class="project-section section-wrap">
+
+    <p class="eyebrow">08 / PROJECT DOCUMENTATION</p>
+
+    <h2>Report & materials</h2>
+
+    <p>
+      The complete project report documents the modelling
+      assumptions, mathematical formulation, parameter
+      estimation, computational implementation, simulations
+      and results.
     </p>
 
     <div class="project-links">
 
-      <a class="button button-primary" href="code/">
-        Python code ↗
+      <a class="button button-primary"
+         href="../../A%20LOTKA%20VOLTERRA%20MODEL.pdf"
+         target="_blank"
+         rel="noopener">
+        Read the full report ↗
       </a>
 
-      <a class="text-link" href="data/">
-        Project data →
-      </a>
+    </div>
 
-      <a class="text-link" href="figures/">
-        Figures & results →
-      </a>
+    <div class="project-note">
+
+      <p>
+        The Python code and project data are available upon request.
+      </p>
 
     </div>
 
   </section>
 
+
+  <!-- CLOSING -->
 
   <section class="closing section-wrap">
 
@@ -292,6 +555,7 @@
   </section>
 
 </main>
+
 
 <footer class="site-footer section-wrap">
 
