@@ -3,229 +3,509 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
 
-    <title>About me — Edamame</title>
+  <meta name="description"
+        content="About Evdokia Aivazidou — mathematics, research and academic interests.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>About — Edamame</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
 </head>
 
 <body>
 
-<header class="topbar">
+<a class="skip-link" href="#main">Skip to content</a>
 
-    <a class="brand" href="index.html">Edamame</a>
 
-    <nav>
-        <a href="content/notes/">Notes</a>
-        <a href="content/research/">Research</a>
-        <a class="active" href="about.html">About me</a>
-        <a href="content/library/">Library</a>
-    </nav>
+<!-- NAVIGATION -->
+
+<header class="site-header">
+
+  <a class="brand" href="index.html" aria-label="Edamame home">
+    <span class="brand-mark">e<span>.</span></span>
+    <span class="brand-name">edamamechi</span>
+  </a>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="content/research/">Research</a>
+    <a href="content/notes/">Notes</a>
+    <a href="content/library/">Library</a>
+    <a class="active" href="about.html">About</a>
+  </nav>
+
+  <button class="theme-toggle"
+          type="button"
+          aria-label="Switch colour theme"
+          title="Switch colour theme">
+
+    <svg class="sun-icon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="3.8"/>
+      <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+    </svg>
+
+    <svg class="moon-icon" viewBox="0 0 24 24">
+      <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z"/>
+    </svg>
+
+  </button>
+
+  <button class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-label="Open navigation">
+    <span></span>
+    <span></span>
+  </button>
 
 </header>
 
 
-<main class="page">
+<main id="main">
 
-    <div class="page-title">
-        <p class="eyebrow">ABOUT</p>
-        <h1>About me</h1>
-    </div>
+  <!-- HERO -->
 
+  <section class="hero section-wrap">
 
-    <div class="about-content">
+    <div class="hero-copy">
 
-        <p class="about-intro">
-            I am Evdokia Aivazidou, a mathematics undergraduate at
-            The Chinese University of Hong Kong, Shenzhen. My academic
-            interests lie in analysis, partial differential equations,
-            geometric analysis, and mathematical modelling.
-        </p>
+      <p class="eyebrow">
+        <span class="eyebrow-line"></span>
+        ABOUT / ACADEMIC PROFILE
+      </p>
 
+      <h1>
+        Evdokia <span class="accent-dot">Aivazidou.</span>
+      </h1>
 
-        <section class="cv-section">
+      <p class="hero-text">
+        Mathematics undergraduate at The Chinese University of Hong Kong,
+        Shenzhen, interested in analysis, partial differential equations,
+        geometric analysis and mathematical modelling.
+      </p>
 
-            <h2>Education</h2>
+      <div class="hero-actions">
 
-            <ul>
-                <li>
-                    <strong>The Chinese University of Hong Kong, Shenzhen (CUHK-SZ)</strong>
-                    <span>Shenzhen, China · Expected 2028</span>
-                    <p>
-                        B.Sc. in Mathematics
-                        <br>
-                        Current MGPA: 3.91/4.00, CGPA: 3.90/4.00
-                    </p>
-                </li>
-            </ul>
+        <a class="button button-primary" href="content/research/">
+          Explore my research
+          <span aria-hidden="true">↗</span>
+        </a>
 
-        </section>
+        <a class="text-link" href="content/notes/">
+          Browse my notes
+          <span aria-hidden="true">→</span>
+        </a>
 
+      </div>
 
-        <section class="cv-section">
-
-            <h2>Professional Experience</h2>
-
-            <ul>
-
-                <li>
-                    <strong>Undergraduate Student Teaching Fellow — Honours Calculus I</strong>
-                    <span>September–December 2025</span>
-                    <p>
-                        Prof. Pan Xingbin, School of Science and Engineering,
-                        The Chinese University of Hong Kong, Shenzhen.
-                    </p>
-                    <ul>
-                        <li>Conducted weekly tutorial sessions for first-year students.</li>
-                        <li>Held regular office hours.</li>
-                        <li>Coordinated with faculty to develop and refine instructional materials.</li>
-                    </ul>
-                </li>
-
-                <li>
-                    <strong>Undergraduate Research Assistant</strong>
-                    <span>May 2026–Present</span>
-                    <p>
-                        Prof. Chen Yuan, School of Science and Engineering,
-                        The Chinese University of Hong Kong, Shenzhen.
-                    </p>
-                    <ul>
-                        <li>
-                            <strong>Project 1: A Classification of Closed Equilibria for a Membrane Energy Following a Generalized Cahn–Hilliard Model</strong>
-                            <span>May 2026–October 2026</span>
-                        </li>
-                        <li>
-                            <strong>Project 2: A Compositional Elastic Curve Gradient Flow with Tangential Transport</strong>
-                            <span>November 2026–Present</span>
-                        </li>
-                    </ul>
-                </li>
-
-            </ul>
-
-        </section>
-
-
-        <section class="cv-section">
-
-            <h2>Modelling Projects and Reading Projects</h2>
-
-            <ul>
-                <li>
-                    <strong>Mathematical Modeling of Plant Community Responses to Irregular Drought</strong>
-                    <span>Joint Research Project</span>
-                    <p>
-                        Collaboratively developed a Lotka–Volterra competition
-                        model incorporating species-specific soil moisture
-                        availability to investigate plant biomass dynamics
-                        under irregular drought in a Mediterranean region.
-                    </p>
-                </li>
-            </ul>
-
-        </section>
-
-
-        <section class="cv-section">
-
-            <h2>Skills &amp; Interests</h2>
-
-            <ul>
-                <li>
-                    <strong>Mathematics &amp; Computing</strong>
-                    <ul>
-                        <li>
-                            <strong>Formal Verification:</strong>
-                            Currently formalizing mathematical proofs using Lean 4.
-                        </li>
-                        <li>
-                            <strong>Technical Tools:</strong>
-                            LaTeX, MATLAB.
-                        </li>
-                    </ul>
-                </li>
-
-                <li>
-                    <strong>Languages</strong>
-                    <ul>
-                        <li><strong>Greek:</strong> Native</li>
-                        <li>
-                            <strong>English:</strong> Proficient
-                            (TOEFL: 112/120; Cambridge CPE Grade B)
-                        </li>
-                        <li><strong>Chinese:</strong> HSK 3</li>
-                    </ul>
-                </li>
-            </ul>
-
-        </section>
-
-
-        <section class="cv-section">
-
-            <h2>Academic Conferences</h2>
-
-        </section>
-
-
-        <section class="cv-section">
-
-            <h2>Awards &amp; Honours</h2>
-
-            <ul>
-                <li>
-                    <strong>Guangdong Scholarship</strong> for Outstanding
-                    International Students
-                    <span>2025</span>
-                </li>
-
-                <li>
-                    <strong>Dean's List</strong>,
-                    School of Science and Engineering, CUHK-SZ
-                    <span>2024–2025, 2025–2026</span>
-                </li>
-
-                <li>
-                    <strong>Academic Scholarship (Tier 2)</strong>,
-                    School of Science and Engineering, CUHK-SZ
-                    <span>2025–2026</span>
-                </li>
-
-                <li>
-                    <strong>Award for Exceptional Performance in National
-                    University Entrance Exams</strong>,
-                    State Scholarship Foundation of Greece
-                    <span>2024</span>
-                </li>
-            </ul>
-
-        </section>
-
-
-        <section class="cv-section">
-
-            <h2>References</h2>
-
-            <p>
-                Academic references are available upon request.
-            </p>
-
-        </section>
+      <p class="eyebrow">
+        SHENZHEN, CHINA · EVDOKIA.AIV@GMAIL.COM
+      </p>
 
     </div>
+
+    <div class="hero-index">
+      <span>05</span>
+      <span class="index-rule"></span>
+      <span>ABOUT</span>
+    </div>
+
+  </section>
+
+
+  <!-- INTRODUCTION -->
+
+  <section class="intro-strip section-wrap">
+
+    <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+    <p class="intro-statement">
+      Interested in understanding mathematical structures,
+      studying their properties, and exploring their applications.
+    </p>
+
+  </section>
+
+
+  <!-- EDUCATION -->
+
+  <section class="section-wrap explore-section">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">01 / ACADEMIC BACKGROUND</p>
+        <h2>Education<span class="accent-dot">.</span></h2>
+      </div>
+
+      <p class="section-aside">Where I study</p>
+    </div>
+
+    <div class="paper-list">
+
+      <div class="paper-item">
+        <span class="paper-number">01</span>
+
+        <div>
+          <h3>The Chinese University of Hong Kong, Shenzhen</h3>
+
+          <p>
+            B.Sc. in Mathematics
+          </p>
+
+          <p>
+            Shenzhen, China · Expected 2028
+          </p>
+
+          <span class="paper-type">
+            CURRENT MGPA: 3.91 / 4.00 · CGPA: 3.90 / 4.00
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+
+  <section class="section-wrap explore-section">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">02 / EXPERIENCE</p>
+        <h2>Professional Experience<span class="accent-dot">.</span></h2>
+      </div>
+
+      <p class="section-aside">Teaching & research</p>
+    </div>
+
+    <div class="paper-list">
+
+      <div class="paper-item">
+
+        <span class="paper-number">01</span>
+
+        <div>
+          <h3>Undergraduate Student Teaching Fellow</h3>
+
+          <p>
+            Honours Calculus I · Prof. Pan Xingbin
+          </p>
+
+          <p>
+            School of Science and Engineering,
+            The Chinese University of Hong Kong, Shenzhen.
+          </p>
+
+          <span class="paper-type">
+            SEPTEMBER – DECEMBER 2025
+          </span>
+
+          <ul>
+            <li>Conducted weekly tutorial sessions for first-year students.</li>
+            <li>Held regular office hours.</li>
+            <li>Coordinated with faculty to develop and refine instructional materials.</li>
+          </ul>
+        </div>
+
+      </div>
+
+
+      <div class="paper-item">
+
+        <span class="paper-number">02</span>
+
+        <div>
+          <h3>Undergraduate Research Assistant</h3>
+
+          <p>
+            Prof. Chen Yuan · School of Science and Engineering,
+            The Chinese University of Hong Kong, Shenzhen.
+          </p>
+
+          <span class="paper-type">
+            MAY 2026 – PRESENT
+          </span>
+
+          <p>
+            <strong>Project 01 · May 2026 – October 2026</strong>
+          </p>
+
+          <p>
+            A Classification of Closed Equilibria for a Membrane Energy
+            Following a Generalized Cahn–Hilliard Model.
+          </p>
+
+          <p>
+            <strong>Project 02 · November 2026 – Present</strong>
+          </p>
+
+          <p>
+            A Compositional Elastic Curve Gradient Flow with Tangential Transport.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MODELLING PROJECTS -->
+
+  <section class="section-wrap explore-section">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">03 / COLLABORATIVE WORK</p>
+        <h2>Modelling Projects<span class="accent-dot">.</span></h2>
+      </div>
+
+      <p class="section-aside">Mathematical modelling</p>
+    </div>
+
+    <div class="paper-list">
+
+      <a class="paper-item"
+         href="content/research/python/modeling/">
+
+        <span class="paper-number">01</span>
+
+        <div>
+          <h3>Mathematical Modeling of Plant Community Responses to Irregular Drought</h3>
+
+          <p>
+            Joint Research Project
+          </p>
+
+          <p>
+            Collaboratively developed a Lotka–Volterra competition
+            model incorporating species-specific soil moisture
+            availability to investigate plant biomass dynamics
+            under irregular drought in a Mediterranean region.
+          </p>
+
+          <span class="paper-type">
+            ECOLOGICAL MODELLING · LOTKA–VOLTERRA · PYTHON · EXPLORE PROJECT ↗
+          </span>
+        </div>
+
+        <span class="paper-arrow">↗</span>
+
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- SKILLS AND INTERESTS -->
+
+  <section class="section-wrap explore-section">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">04 / TOOLKIT</p>
+        <h2>Skills & Interests<span class="accent-dot">.</span></h2>
+      </div>
+
+      <p class="section-aside">Mathematics & beyond</p>
+    </div>
+
+    <div class="feature-grid">
+
+      <div class="feature-card">
+
+        <div class="card-top">
+          <span class="card-number">01 / COMPUTING</span>
+        </div>
+
+        <div class="feature-symbol symbol-research">∫</div>
+
+        <div>
+          <h3>Mathematics & Computing</h3>
+
+          <p>
+            <strong>Formal Verification:</strong>
+            Currently formalizing mathematical proofs using Lean 4.
+          </p>
+
+          <p>
+            <strong>Technical Tools:</strong>
+            LaTeX, MATLAB.
+          </p>
+        </div>
+
+      </div>
+
+
+      <div class="feature-card">
+
+        <div class="card-top">
+          <span class="card-number">02 / LANGUAGES</span>
+        </div>
+
+        <div class="feature-symbol symbol-notes">文</div>
+
+        <div>
+          <h3>Languages</h3>
+
+          <p><strong>Greek:</strong> Native</p>
+
+          <p>
+            <strong>English:</strong> Proficient
+            (TOEFL: 112/120; Cambridge CPE Grade B)
+          </p>
+
+          <p><strong>Chinese:</strong> HSK 3</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ACADEMIC CONFERENCES -->
+
+  <section class="section-wrap explore-section">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">05 / ACADEMIC ACTIVITIES</p>
+        <h2>Academic Conferences<span class="accent-dot">.</span></h2>
+      </div>
+    </div>
+
+    <p class="section-aside">
+      Conference participation and presentations will be added here.
+    </p>
+
+  </section>
+
+
+  <!-- AWARDS -->
+
+  <section class="section-wrap explore-section">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">06 / RECOGNITION</p>
+        <h2>Awards & Honours<span class="accent-dot">.</span></h2>
+      </div>
+
+      <p class="section-aside">Academic achievements</p>
+    </div>
+
+    <div class="paper-list">
+
+      <div class="paper-item">
+        <span class="paper-number">01</span>
+        <div>
+          <h3>Guangdong Scholarship</h3>
+          <p>For Outstanding International Students</p>
+          <span class="paper-type">2025</span>
+        </div>
+      </div>
+
+      <div class="paper-item">
+        <span class="paper-number">02</span>
+        <div>
+          <h3>Dean's List</h3>
+          <p>School of Science and Engineering, CUHK-SZ</p>
+          <span class="paper-type">2024–2025 · 2025–2026</span>
+        </div>
+      </div>
+
+      <div class="paper-item">
+        <span class="paper-number">03</span>
+        <div>
+          <h3>Academic Scholarship (Tier 2)</h3>
+          <p>School of Science and Engineering, CUHK-SZ</p>
+          <span class="paper-type">2025–2026</span>
+        </div>
+      </div>
+
+      <div class="paper-item">
+        <span class="paper-number">04</span>
+        <div>
+          <h3>Award for Exceptional Performance in National University Entrance Exams</h3>
+          <p>State Scholarship Foundation of Greece</p>
+          <span class="paper-type">2024</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- REFERENCES -->
+
+  <section class="section-wrap explore-section">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">07 / CONTACT</p>
+        <h2>References<span class="accent-dot">.</span></h2>
+      </div>
+    </div>
+
+    <p class="section-aside">
+      Academic references are available upon request.
+    </p>
+
+  </section>
+
+
+  <!-- CLOSING -->
+
+  <section class="closing section-wrap">
+
+    <div class="closing-mark">e.</div>
+
+    <div>
+      <p class="eyebrow">THANKS FOR STOPPING BY</p>
+    </div>
+
+    <a class="round-link"
+       href="index.html"
+       aria-label="Return to homepage">↗</a>
+
+  </section>
 
 </main>
 
 
-<footer>
-    © 2026 Edamame
+<!-- FOOTER -->
+
+<footer class="site-footer section-wrap">
+
+  <span>
+    © <span id="year"></span> EDAMAMECHI
+  </span>
+
+  <span>
+    That's all folks <b>✳</b>
+  </span>
+
+  <a href="#main">BACK TO TOP ↑</a>
+
 </footer>
 
 </body>
