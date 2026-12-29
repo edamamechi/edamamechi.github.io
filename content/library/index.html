@@ -1,0 +1,747 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+
+  <meta name="description"
+        content="A personal collection of mathematical books, literature, academic essays and projects.">
+
+  <title>Library — Edamame</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/main.js" defer></script>
+
+  <style>
+    .library-section {
+      padding-top: 55px;
+      padding-bottom: 25px;
+    }
+
+    .library-section h2 {
+      font-family: Manrope, sans-serif;
+      font-size: 27px;
+      margin-bottom: 22px;
+    }
+
+    .library-group {
+      margin-top: 35px;
+    }
+
+    .library-group h3 {
+      font-family: Manrope, sans-serif;
+      font-size: 18px;
+      margin-bottom: 14px;
+    }
+
+    .library-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .library-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 25px;
+      padding: 17px 5px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .library-item strong {
+      display: block;
+      font-family: Manrope, sans-serif;
+      font-weight: 600;
+    }
+
+    .library-item p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+      margin: 5px 0 0;
+    }
+
+    .library-meta {
+      color: var(--accent);
+      font-family: "DM Mono", monospace;
+      font-size: 10px;
+      letter-spacing: .5px;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .writing-item {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      border-top: 1px solid var(--border);
+      padding: 23px 5px;
+      transition: padding .2s ease;
+    }
+
+    .writing-item:last-child {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .writing-item:hover {
+      padding-left: 12px;
+    }
+
+    .writing-item h3 {
+      font-family: Manrope, sans-serif;
+      font-size: 19px;
+      margin: 8px 0;
+    }
+
+    .writing-item p {
+      color: var(--muted);
+      line-height: 1.75;
+      max-width: 760px;
+      margin: 0;
+    }
+
+    .writing-type {
+      font-family: "DM Mono", monospace;
+      font-size: 10px;
+      color: var(--accent);
+      letter-spacing: .5px;
+    }
+
+    .library-note {
+      border: 1px solid var(--border);
+      padding: 22px;
+      margin-top: 25px;
+    }
+
+    .library-note p {
+      color: var(--muted);
+      line-height: 1.75;
+      margin: 0;
+    }
+
+    @media (max-width: 650px) {
+      .library-item {
+        flex-direction: column;
+        gap: 7px;
+      }
+
+      .library-meta {
+        text-align: left;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- NAVIGATION -->
+
+<header class="site-header">
+
+  <a class="brand" href="../../index.html">
+    <span class="brand-mark">e<span>.</span></span>
+    <span class="brand-name">edamamechi</span>
+  </a>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="../../index.html">Home</a>
+    <a href="../research/">Research</a>
+    <a href="../notes/">Notes</a>
+    <a class="active" href="./">Library</a>
+    <a href="../../about.html">About</a>
+  </nav>
+
+  <button class="theme-toggle"
+          type="button"
+          aria-label="Switch colour theme"
+          title="Switch colour theme">
+
+    <svg class="sun-icon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="3.8"/>
+      <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l-1.42-1.42m11.3-11.3 1.42-1.42"/>
+    </svg>
+
+    <svg class="moon-icon" viewBox="0 0 24 24">
+      <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z"/>
+    </svg>
+
+  </button>
+
+  <button class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-label="Open navigation">
+    <span></span>
+    <span></span>
+  </button>
+
+</header>
+
+
+<main id="main">
+
+  <!-- INTRODUCTION -->
+
+  <section class="section-wrap"
+           style="padding-top:90px;padding-bottom:65px">
+
+    <p class="eyebrow">
+      BOOKS / ARTICLES / IDEAS
+    </p>
+
+    <h1>
+      My Library<span class="accent-dot">.</span>
+    </h1>
+
+    <p class="hero-text">
+      A personal collection of books, mathematical references,
+      academic writing and ideas worth keeping.
+    </p>
+
+  </section>
+
+
+  <!-- MATHEMATICAL BOOKS -->
+
+  <section class="library-section section-wrap">
+
+    <p class="eyebrow">01 / MATHEMATICS</p>
+
+    <h2>Mathematical Books</h2>
+
+    <div class="library-group">
+
+      <h3>Analysis — Real & Complex</h3>
+
+      <div class="library-list">
+
+        <div class="library-item">
+          <div>
+            <strong>Calculus</strong>
+            <p>Michael Spivak</p>
+          </div>
+          <span class="library-meta">CALCULUS</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Understanding Analysis</strong>
+            <p>Stephen Abbott</p>
+          </div>
+          <span class="library-meta">REAL ANALYSIS</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>A First Course in Real Analysis</strong>
+            <p>Michael H. Protter and Charles B. Morrey Jr.</p>
+          </div>
+          <span class="library-meta">REAL ANALYSIS</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Problems in Mathematical Analysis</strong>
+            <p>Boris P. Demidovich</p>
+          </div>
+          <span class="library-meta">PROBLEMS</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Analysis I</strong>
+            <p>Terence Tao</p>
+          </div>
+          <span class="library-meta">ANALYSIS</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Analysis II</strong>
+            <p>Terence Tao</p>
+          </div>
+          <span class="library-meta">ANALYSIS</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Complex Variables and Applications</strong>
+            <p>James Ward Brown and Ruel V. Churchill</p>
+          </div>
+          <span class="library-meta">COMPLEX ANALYSIS</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Real Analysis</strong>
+            <p>H. L. Royden and Patrick Fitzpatrick</p>
+          </div>
+          <span class="library-meta">REAL ANALYSIS</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Analysis</strong>
+            <p>Michalis Papadimitrakis · In Greek</p>
+          </div>
+          <span class="library-meta">ANALYSIS</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Measure, Integration & Real Analysis</strong>
+            <p>Sheldon Axler</p>
+          </div>
+          <span class="library-meta">MEASURE THEORY</span>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="library-group">
+
+      <h3>Linear Algebra</h3>
+
+      <div class="library-list">
+
+        <div class="library-item">
+          <div>
+            <strong>Linear Algebra</strong>
+            <p>Stephen H. Friedberg, Arnold J. Insel and Lawrence E. Spence</p>
+          </div>
+          <span class="library-meta">LINEAR ALGEBRA</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Linear Algebra Done Right</strong>
+            <p>Sheldon Axler</p>
+          </div>
+          <span class="library-meta">LINEAR ALGEBRA</span>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="library-group">
+
+      <h3>Differential Equations</h3>
+
+      <div class="library-list">
+
+        <div class="library-item">
+          <div>
+            <strong>Differential Equations and Their Applications</strong>
+            <p>Martin Braun</p>
+          </div>
+          <span class="library-meta">ODEs</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Partial Differential Equations: An Introduction</strong>
+            <p>Walter A. Strauss</p>
+          </div>
+          <span class="library-meta">PDEs</span>
+        </div>
+
+        <div class="library-item">
+          <div>
+            <strong>Μερικές Διαφορικές Εξισώσεις</strong>
+            <p>Αλικάκος και Ακρίβης · In Greek</p>
+          </div>
+          <span class="library-meta">PDEs</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- GREEK LITERATURE -->
+
+  <section class="library-section section-wrap">
+
+    <p class="eyebrow">02 / LITERATURE</p>
+
+    <h2>Greek Literature</h2>
+
+    <div class="library-list">
+
+      <div class="library-item">
+        <div>
+          <strong>The Murderess</strong>
+          <p>Alexandros Papadiamantis</p>
+        </div>
+        <span class="library-meta">NOVEL</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Selected Stories</strong>
+          <p>Georgios Vizyinos</p>
+        </div>
+        <span class="library-meta">SHORT STORIES</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Scenes from the Life of Matthias Almosino</strong>
+          <p>Isidoros Zourgos</p>
+        </div>
+        <span class="library-meta">NOVEL</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Poems</strong>
+          <p>Constantine P. Cavafy</p>
+        </div>
+        <span class="library-meta">POETRY</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Why I Killed My Best Friend</strong>
+          <p>Amanda Michalopoulou</p>
+        </div>
+        <span class="library-meta">NOVEL</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Καταστροφές και Θρίαμβοι</strong>
+          <p>Στάθης Ν. Καλύβας</p>
+        </div>
+        <span class="library-meta">NON-FICTION</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- INTERNATIONAL LITERATURE -->
+
+  <section class="library-section section-wrap">
+
+    <p class="eyebrow">03 / LITERATURE</p>
+
+    <h2>International Literature</h2>
+
+    <div class="library-list">
+
+      <div class="library-item">
+        <div>
+          <strong>The Grapes of Wrath</strong>
+          <p>John Steinbeck</p>
+        </div>
+        <span class="library-meta">NOVEL</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>A Good Man Is Hard to Find and Other Stories</strong>
+          <p>Flannery O'Connor</p>
+        </div>
+        <span class="library-meta">SHORT STORIES</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>The Old Man and the Sea</strong>
+          <p>Ernest Hemingway</p>
+        </div>
+        <span class="library-meta">NOVELLA</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>The Lord of the Rings</strong>
+          <p>J. R. R. Tolkien</p>
+        </div>
+        <span class="library-meta">FANTASY</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Death in Venice</strong>
+          <p>Thomas Mann</p>
+        </div>
+        <span class="library-meta">NOVELLA</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>The Catcher in the Rye</strong>
+          <p>J. D. Salinger</p>
+        </div>
+        <span class="library-meta">NOVEL</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Of Mice and Men</strong>
+          <p>John Steinbeck</p>
+        </div>
+        <span class="library-meta">NOVELLA</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>The Fall</strong>
+          <p>Albert Camus</p>
+        </div>
+        <span class="library-meta">NOVEL</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>The Nickel Boys</strong>
+          <p>Colson Whitehead</p>
+        </div>
+        <span class="library-meta">NOVEL</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Darkness at Noon</strong>
+          <p>Arthur Koestler</p>
+        </div>
+        <span class="library-meta">POLITICAL FICTION</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- NON-FICTION AND PHILOSOPHY -->
+
+  <section class="library-section section-wrap">
+
+    <p class="eyebrow">04 / IDEAS & PHILOSOPHY</p>
+
+    <h2>Non-fiction & Philosophy</h2>
+
+    <div class="library-list">
+
+      <div class="library-item">
+        <div>
+          <strong>Sapiens: A Brief History of Humankind</strong>
+          <p>Yuval Noah Harari</p>
+        </div>
+        <span class="library-meta">HISTORY</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Homo Deus: A Brief History of Tomorrow</strong>
+          <p>Yuval Noah Harari</p>
+        </div>
+        <span class="library-meta">HISTORY</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>A Mathematician's Apology</strong>
+          <p>G. H. Hardy</p>
+        </div>
+        <span class="library-meta">MATHEMATICS</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>The Chimp Paradox</strong>
+          <p>Professor Steve Peters</p>
+        </div>
+        <span class="library-meta">PSYCHOLOGY</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Meditations</strong>
+          <p>Marcus Aurelius</p>
+        </div>
+        <span class="library-meta">PHILOSOPHY</span>
+      </div>
+
+      <div class="library-item">
+        <div>
+          <strong>Fermat's Last Theorem</strong>
+          <p>Simon Singh</p>
+        </div>
+        <span class="library-meta">MATHEMATICS</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ACADEMIC WRITING -->
+
+  <section class="library-section section-wrap">
+
+    <p class="eyebrow">05 / ACADEMIC WRITING</p>
+
+    <h2>Essays & Academic Papers</h2>
+
+    <p class="hero-text">
+      Essays exploring mathematics, philosophy, the history
+      of science and the relationship between mathematical
+      ideas and wider academic questions.
+    </p>
+
+    <a class="writing-item"
+       href="writing/Interpreting_the_Debate_of_Spacetime.docx">
+
+      <span class="writing-type">PHILOSOPHY OF SCIENCE · SPACETIME</span>
+
+      <h3>Interpreting the Debate of Spacetime Through Conventionalism</h3>
+
+      <p>
+        An examination of the philosophical debate surrounding
+        spacetime, from Newton, Leibniz and Kant to Poincaré
+        and Einstein, through the perspective of conventionalism.
+      </p>
+
+    </a>
+
+    <a class="writing-item"
+       href="writing/Math_Anxiety_and_Peer_Competition.docx">
+
+      <span class="writing-type">MATHEMATICS EDUCATION · EMPIRICAL RESEARCH</span>
+
+      <h3>
+        The Role of Previous Mathematical Background and Peer
+        Competition in Shaping International Students' Math
+        Anxiety and Attitude Towards Mathematics
+      </h3>
+
+      <p>
+        A study investigating how previous mathematical preparation,
+        current academic performance and peer competition relate
+        to mathematics anxiety and attitudes towards mathematics
+        among international students at CUHK-Shenzhen.
+      </p>
+
+    </a>
+
+    <a class="writing-item"
+       href="writing/Plato_and_Euclid_Approaching_Truth.docx">
+
+      <span class="writing-type">HISTORY & PHILOSOPHY OF MATHEMATICS</span>
+
+      <h3>Plato & Euclid: Approaching Truth</h3>
+
+      <p>
+        A comparison of Plato's metaphysical conception of truth
+        and Euclid's axiomatic approach, examining the role of
+        mathematical reasoning and the implications of non-Euclidean
+        geometries for the idea of eternal truth.
+      </p>
+
+    </a>
+
+  </section>
+
+
+  <!-- PROJECTS AND PROPOSALS -->
+
+  <section class="library-section section-wrap">
+
+    <p class="eyebrow">06 / PROJECTS & PROPOSALS</p>
+
+    <h2>Research Ideas & Proposals</h2>
+
+    <a class="writing-item"
+       href="writing/ProofIt_Technical_Proposal.docx">
+
+      <span class="writing-type">MATHEMATICS EDUCATION · EDUCATIONAL TECHNOLOGY</span>
+
+      <h3>
+        ProofIt: An Interactive Tutorial System for Developing
+        Proof Comprehension and Writing in Undergraduate Mathematics
+      </h3>
+
+      <p>
+        A proposal for an interactive tutorial system combining
+        guided instruction with an application designed to develop
+        students' understanding and construction of mathematical
+        proofs. The proposed system includes proof-comprehension
+        prompts and proof-construction exercises with semantic,
+        algebraic and logical gaps.
+      </p>
+
+    </a>
+
+    <div class="library-note">
+
+      <p>
+        This archive is gradually expanding. Additional essays,
+        reading materials and projects will be added as they
+        become available.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- CLOSING -->
+
+  <section class="closing section-wrap">
+
+    <div class="closing-mark">e.</div>
+
+    <div>
+      <p class="eyebrow">
+        IDEAS ARE WORTH KEEPING
+      </p>
+    </div>
+
+    <a class="round-link"
+       href="../../index.html"
+       aria-label="Return home">↗</a>
+
+  </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer section-wrap">
+
+  <span>
+    © <span id="year"></span> EDAMAMECHI
+  </span>
+
+  <span>
+    That's all folks <b>✳</b>
+  </span>
+
+  <a href="#main">BACK TO TOP ↑</a>
+
+</footer>
+
+</body>
+</html>
