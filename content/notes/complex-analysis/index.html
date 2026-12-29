@@ -1,0 +1,563 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+
+  <meta name="description"
+        content="Handwritten MAT3253 Complex Analysis notes from Spring 2026 at CUHK-Shenzhen, taught by Prof. Kenneth Shum.">
+
+  <title>Complex Analysis — Edamame</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="../../../assets/css/style.css">
+  <script src="../../../assets/js/main.js" defer></script>
+
+  <style>
+
+    .course-hero {
+      padding-top: 85px;
+      padding-bottom: 65px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .course-hero h1 {
+      font-family: Manrope, sans-serif;
+      font-size: clamp(40px, 6vw, 70px);
+      line-height: 1.1;
+      letter-spacing: -2.5px;
+      margin: 25px 0;
+    }
+
+    .course-hero h1 span {
+      color: var(--accent);
+    }
+
+    .course-intro {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .course-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 35px;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .meta-label {
+      font-family: "DM Mono", monospace;
+      font-size: 10px;
+      color: var(--muted);
+      letter-spacing: 1px;
+    }
+
+    .meta-value {
+      font-family: Manrope, sans-serif;
+      font-size: 14px;
+    }
+
+    .course-section {
+      padding-top: 60px;
+      padding-bottom: 20px;
+    }
+
+    .course-section h2 {
+      font-family: Manrope, sans-serif;
+      font-size: 28px;
+      letter-spacing: -1px;
+      margin-bottom: 15px;
+    }
+
+    .course-description {
+      color: var(--muted);
+      max-width: 720px;
+      line-height: 1.85;
+    }
+
+    .material-list {
+      margin-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .material-item {
+      display: grid;
+      grid-template-columns: 45px 1fr auto;
+      align-items: center;
+      gap: 18px;
+      padding: 23px 5px;
+      border-bottom: 1px solid var(--border);
+      color: inherit;
+      text-decoration: none;
+      transition: padding .2s ease;
+    }
+
+    .material-item:hover {
+      padding-left: 12px;
+    }
+
+    .material-number {
+      font-family: "DM Mono", monospace;
+      font-size: 12px;
+      color: var(--accent);
+    }
+
+    .material-item h3 {
+      font-family: Manrope, sans-serif;
+      font-size: 17px;
+      margin: 0 0 6px;
+    }
+
+    .material-item p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .material-type {
+      display: block;
+      font-family: "DM Mono", monospace;
+      font-size: 10px;
+      color: var(--muted);
+      margin-top: 9px;
+    }
+
+    .material-arrow {
+      color: var(--accent);
+      font-size: 20px;
+    }
+
+    .course-note {
+      padding: 28px;
+      margin-top: 25px;
+      border: 1px solid var(--border);
+      background: var(--surface, transparent);
+    }
+
+    .course-note p {
+      color: var(--muted);
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .reference-list {
+      margin-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .reference-item {
+      display: grid;
+      grid-template-columns: 45px 1fr;
+      gap: 18px;
+      padding: 18px 5px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .reference-number {
+      font-family: "DM Mono", monospace;
+      font-size: 12px;
+      color: var(--accent);
+      padding-top: 3px;
+    }
+
+    .reference-item p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .reference-item em {
+      color: inherit;
+    }
+
+    .reference-note {
+      display: block;
+      font-family: "DM Mono", monospace;
+      font-size: 10px;
+      margin-top: 5px;
+      color: var(--muted);
+    }
+
+    .reference-item a {
+      color: inherit;
+      text-decoration-color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 600px) {
+      .course-meta {
+        gap: 20px;
+      }
+
+      .material-item {
+        grid-template-columns: 30px 1fr auto;
+        gap: 10px;
+      }
+
+      .reference-item {
+        grid-template-columns: 30px 1fr;
+        gap: 10px;
+      }
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+
+<!-- NAVIGATION -->
+
+<header class="site-header">
+
+  <a class="brand" href="../../../index.html">
+    <span class="brand-mark">e<span>.</span></span>
+    <span class="brand-name">edamamechi</span>
+  </a>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="../../../index.html">Home</a>
+    <a href="../../../content/research/">Research</a>
+    <a class="active" href="../">Notes</a>
+    <a href="../../../content/library/">Library</a>
+    <a href="../../../about.html">About</a>
+  </nav>
+
+  <button class="theme-toggle"
+          type="button"
+          aria-label="Switch colour theme"
+          title="Switch colour theme">
+
+    <svg class="sun-icon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="3.8"/>
+      <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l-1.42-1.42m11.3-11.3 1.42-1.42"/>
+    </svg>
+
+    <svg class="moon-icon" viewBox="0 0 24 24">
+      <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z"/>
+    </svg>
+
+  </button>
+
+  <button class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-label="Open navigation">
+    <span></span>
+    <span></span>
+  </button>
+
+</header>
+
+
+<main id="main">
+
+
+  <!-- COURSE INTRODUCTION -->
+
+  <section class="course-hero section-wrap">
+
+    <p class="eyebrow">
+      <span class="eyebrow-line"></span>
+      NOTES / MATHEMATICS / COMPLEX ANALYSIS
+    </p>
+
+    <h1>
+      Complex <span>Analysis.</span>
+    </h1>
+
+    <p class="course-intro">
+      A collection of handwritten notes from the study of
+      Complex Analysis, covering the geometry of complex
+      numbers, holomorphic functions, conformal mappings
+      and the central results of Cauchy's theory.
+    </p>
+
+    <div class="course-meta">
+
+      <div class="meta-item">
+        <span class="meta-label">COURSE</span>
+        <span class="meta-value">MAT3253 · Complex Analysis</span>
+      </div>
+
+      <div class="meta-item">
+        <span class="meta-label">SEMESTER</span>
+        <span class="meta-value">Spring 2026</span>
+      </div>
+
+      <div class="meta-item">
+        <span class="meta-label">INSTRUCTOR</span>
+        <span class="meta-value">Prof. Kenneth Shum</span>
+      </div>
+
+      <div class="meta-item">
+        <span class="meta-label">UNIVERSITY</span>
+        <span class="meta-value">CUHK-Shenzhen</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT THE NOTES -->
+
+  <section class="course-section section-wrap">
+
+    <p class="eyebrow">01 / ABOUT THE NOTES</p>
+
+    <h2>About these materials</h2>
+
+    <p class="course-description">
+      These notes were written by hand during the Spring
+      Semester of 2026 in MAT3253, Complex Analysis, at
+      The Chinese University of Hong Kong, Shenzhen,
+      with Prof. Kenneth Shum as the course instructor.
+    </p>
+
+    <p class="course-description">
+      The material is presented in its original handwritten
+      form. I have kept the notes handwritten rather than
+      converting them into LaTeX, since many arguments are
+      accompanied by geometric drawings, complex-plane
+      illustrations and other visual explanations that are
+      an integral part of the presentation.
+    </p>
+
+    <p class="course-description">
+      The complete collection is divided into three parts,
+      following the progression of the course material.
+    </p>
+
+    <div class="course-note">
+      <p>
+        <strong>Note:</strong> These are personal course notes
+        and are intended as a supplementary study resource.
+        They should be read alongside the instructor's
+        lecture materials and the references listed below.
+      </p>
+    </div>
+
+  </section>
+
+
+  <!-- HANDWRITTEN NOTES -->
+
+  <section class="course-section section-wrap">
+
+    <p class="eyebrow">02 / HANDWRITTEN LECTURE NOTES</p>
+
+    <h2>Complete handwritten notes</h2>
+
+    <p class="course-description">
+      The notes are organised into three consecutive PDF
+      files. Each part covers a portion of the course,
+      preserving the original handwritten explanations,
+      calculations and geometric illustrations.
+    </p>
+
+    <div class="material-list">
+
+      <a class="material-item"
+         href="MAT3253_Complex_Analysis_Part_1.pdf"
+         target="_blank"
+         rel="noopener">
+
+        <span class="material-number">01</span>
+
+        <div>
+          <h3>Part I — Complex Numbers and Conformal Mapping</h3>
+
+          <p>
+            The foundations of complex analysis, including
+            complex numbers and their geometric interpretation,
+            polar representation, powers and roots, inversion,
+            Möbius transformations and conformal mapping.
+          </p>
+
+          <span class="material-type">
+            PDF · HANDWRITTEN NOTES · PART 1
+          </span>
+        </div>
+
+        <span class="material-arrow">↗</span>
+
+      </a>
+
+
+      <a class="material-item"
+         href="MAT3253_Complex_Analysis_Part_2.pdf"
+         target="_blank"
+         rel="noopener">
+
+        <span class="material-number">02</span>
+
+        <div>
+          <h3>Part II — Holomorphic Functions and Cauchy's Integral Formula</h3>
+
+          <p>
+            Continuation of the course material, including
+            conformality, harmonic functions, sequences and
+            series of complex functions, and the development
+            of Cauchy's integral formula.
+          </p>
+
+          <span class="material-type">
+            PDF · HANDWRITTEN NOTES · PART 2
+          </span>
+        </div>
+
+        <span class="material-arrow">↗</span>
+
+      </a>
+
+
+      <a class="material-item"
+         href="MAT3253_Complex_Analysis_Part_3.pdf"
+         target="_blank"
+         rel="noopener">
+
+        <span class="material-number">03</span>
+
+        <div>
+          <h3>Part III — Cauchy's Theorem and Further Results</h3>
+
+          <p>
+            The continuation of Cauchy's theory, including
+            Cauchy's theorem, contour integration, primitives,
+            Cauchy-type results and further topics in
+            complex analysis.
+          </p>
+
+          <span class="material-type">
+            PDF · HANDWRITTEN NOTES · PART 3
+          </span>
+        </div>
+
+        <span class="material-arrow">↗</span>
+
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- REFERENCES -->
+
+  <section class="course-section section-wrap">
+
+    <p class="eyebrow">03 / REFERENCES</p>
+
+    <h2>Books and further reading</h2>
+
+    <p class="course-description">
+      The course material and my own study were informed
+      by the instructor's lecture notes and the following
+      references.
+    </p>
+
+    <div class="reference-list">
+
+      <div class="reference-item">
+        <span class="reference-number">01</span>
+        <div>
+          <p>
+            Prof. Kenneth Shum,
+            <em>Lecture Notes for MAT3253 — Complex Analysis</em>.
+            CUHK-Shenzhen, Spring 2026.
+          </p>
+          <span class="reference-note">
+            COURSE LECTURE NOTES
+          </span>
+        </div>
+      </div>
+
+
+      <div class="reference-item">
+        <span class="reference-number">02</span>
+        <div>
+          <p>
+            James Ward Brown and Ruel V. Churchill,
+            <em>Complex Variables and Applications</em>.
+          </p>
+          <span class="reference-note">
+            TEXTBOOK
+          </span>
+        </div>
+      </div>
+
+
+      <div class="reference-item">
+        <span class="reference-number">03</span>
+        <div>
+          <p>
+            Μιχάλης Παπαδημητράκης,
+            <em>Μιγαδική Ανάλυση</em>.
+            Kallipos, Open Academic Editions, 2024.
+            <a href="https://doi.org/10.57713/kallipos-1005"
+               target="_blank"
+               rel="noopener">Publication details ↗</a>
+          </p>
+          <span class="reference-note">
+            GREEK LECTURE NOTES / TEXTBOOK
+          </span>
+        </div>
+      </div>
+
+
+      <div class="reference-item">
+        <span class="reference-number">04</span>
+        <div>
+          <p>
+            Elias M. Stein and Rami Shakarchi,
+            <em>Complex Analysis</em>.
+            Princeton Lectures in Analysis, Volume II.
+            Princeton University Press, 2003.
+          </p>
+          <span class="reference-note">
+            TEXTBOOK
+          </span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+  <div class="section-wrap">
+    <p>© 2026 Edamame — Mathematics & Research.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
